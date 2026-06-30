@@ -1,0 +1,118 @@
+canonical_identifier: bkk:krp/KR4d0575/SBCK/v1
+canonical_location: https://kanripo.org/bkk/KR4d0575/SBCK/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 倪雲林先生詩集
+  date: '2015-09-11 16:30:42.022285'
+  source:
+    repository: kanripo
+    path: KR4d0575
+  edition:
+    short: SBCK
+    label: 【四部叢刊】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4d0575_000-SBCK.yaml, hash: 'sha256:e2d71bbcca13b9ad99caf75034dc14709287b7fa33b03df68f000a21cfc01bdf'}
+  - {seq: 1, filename: KR4d0575_001-SBCK.yaml, hash: 'sha256:5244310ee160a467accb11ad240477d95f63ba1a0173b249169df766c0750ad0'}
+  - {seq: 2, filename: KR4d0575_002-SBCK.yaml, hash: 'sha256:ce4a5654ebd5e596be266046bfa3428f099615f5f053bedf669898c3fc523806'}
+  - {seq: 3, filename: KR4d0575_003-SBCK.yaml, hash: 'sha256:260efdaaa28eb39a21542146fcbeba9e6f6e386a5c6c259fa0eff6af2903c238'}
+  - {seq: 4, filename: KR4d0575_004-SBCK.yaml, hash: 'sha256:51f237d786a6a676e3aa813e4c7a5137a6378b1c29e3029aa71c5d399bdef685'}
+  - {seq: 5, filename: KR4d0575_005-SBCK.yaml, hash: 'sha256:374d49136e3eda8be6d01608ba73b7bb26d8a5f483d74bcdc5bf6b2ba9a2ae71'}
+  - {seq: 6, filename: KR4d0575_006-SBCK.yaml, hash: 'sha256:c7e81965928a13bf822430364db24641b1396772ded89168bb6ed0df5243d7b1'}
+  - {seq: 7, filename: KR4d0575_007-SBCK.yaml, hash: 'sha256:0532bda1588a66a69f4ebf4df1332313e854046a39d7d03f647b6c41de48e643'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4d0575_000-SBCK.markers.yaml, hash: 'sha256:18bd50ab42b06449e6ca1612eb813041bcd301d49eb744dca4a13d4766e6631f'}
+  - {seq: 1, role: markers, filename: assets/KR4d0575_001-SBCK.markers.yaml, hash: 'sha256:04626d79c1d4ebd3d71afd987c7aad73c044bf9148b7ec2951901503df557bef'}
+  - {seq: 2, role: markers, filename: assets/KR4d0575_002-SBCK.markers.yaml, hash: 'sha256:855fbdb2b8f090cc1af6e40f6498a922c106717e3fbf026b51995c37cf410915'}
+  - {seq: 3, role: markers, filename: assets/KR4d0575_003-SBCK.markers.yaml, hash: 'sha256:b5ccfa85bc6bb17c57a9c70cd5dd1a1297a22c9d53796809e057435438a5bc35'}
+  - {seq: 4, role: markers, filename: assets/KR4d0575_004-SBCK.markers.yaml, hash: 'sha256:02398cf586e8b19072efa6953ab2815afd81d8d2732294d5540e02186be4e85d'}
+  - {seq: 5, role: markers, filename: assets/KR4d0575_005-SBCK.markers.yaml, hash: 'sha256:503abedf6712419bc647a166b446017aad2d3ce6eda6104eac554faa3276557f'}
+  - {seq: 6, role: markers, filename: assets/KR4d0575_006-SBCK.markers.yaml, hash: 'sha256:2bbb432dc13f98dfa6bc4b71f1d78cfcf820fc820ccc79ae6c3cb1e9041aad48'}
+  - {seq: 7, role: markers, filename: assets/KR4d0575_007-SBCK.markers.yaml, hash: 'sha256:a9a87676ef9f6ce117d4763be5f73878d15e4e084d3e8e96a57ae842b69ed4ca'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4d0575_SBCK_000-1a
+    span:
+    - body
+    - 0
+    - 414
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4d0575_SBCK_001-1a
+    span:
+    - body
+    - 0
+    - 12499
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4d0575_SBCK_002-1a
+    span:
+    - body
+    - 0
+    - 5830
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4d0575_SBCK_003-1a
+    span:
+    - body
+    - 0
+    - 4526
+  label: juan 003
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4d0575_SBCK_004-1a
+    span:
+    - body
+    - 0
+    - 14402
+  label: juan 004
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR4d0575_SBCK_005-1a
+    span:
+    - body
+    - 0
+    - 1160
+  label: juan 005
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR4d0575_SBCK_006-1a
+    span:
+    - body
+    - 0
+    - 9958
+  label: juan 006
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR4d0575_SBCK_007-1a
+    span:
+    - body
+    - 0
+    - 363
+  label: juan 007
+  type: section
+  level: 1
+hash: sha256:735e72ed3495816a3ca050807a0b4b8eda63c232be0c9a717eec0fd48d7de751
