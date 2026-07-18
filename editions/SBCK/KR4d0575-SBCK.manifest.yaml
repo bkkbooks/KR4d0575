@@ -27,12 +27,12 @@ assets:
   - {seq: 7, filename: KR4d0575_007-SBCK.yaml, hash: 'sha256:0532bda1588a66a69f4ebf4df1332313e854046a39d7d03f647b6c41de48e643'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR4d0575_000-SBCK.markers.yaml, hash: 'sha256:18bd50ab42b06449e6ca1612eb813041bcd301d49eb744dca4a13d4766e6631f'}
-  - {seq: 1, role: markers, filename: assets/KR4d0575_001-SBCK.markers.yaml, hash: 'sha256:04626d79c1d4ebd3d71afd987c7aad73c044bf9148b7ec2951901503df557bef'}
+  - {seq: 1, role: markers, filename: assets/KR4d0575_001-SBCK.markers.yaml, hash: 'sha256:b9c3a097b32a0876d1809f2a9f683f4c81e6f56da2cc7e29927563f6e4423118'}
   - {seq: 2, role: markers, filename: assets/KR4d0575_002-SBCK.markers.yaml, hash: 'sha256:855fbdb2b8f090cc1af6e40f6498a922c106717e3fbf026b51995c37cf410915'}
-  - {seq: 3, role: markers, filename: assets/KR4d0575_003-SBCK.markers.yaml, hash: 'sha256:b5ccfa85bc6bb17c57a9c70cd5dd1a1297a22c9d53796809e057435438a5bc35'}
-  - {seq: 4, role: markers, filename: assets/KR4d0575_004-SBCK.markers.yaml, hash: 'sha256:02398cf586e8b19072efa6953ab2815afd81d8d2732294d5540e02186be4e85d'}
+  - {seq: 3, role: markers, filename: assets/KR4d0575_003-SBCK.markers.yaml, hash: 'sha256:a838ccd1a301066df75344844c0c04ab2bda32c176008d17be7aca5b2872722c'}
+  - {seq: 4, role: markers, filename: assets/KR4d0575_004-SBCK.markers.yaml, hash: 'sha256:320659bec660631273251e457fce7498e056f7b7c7855ef57204fe8393652d11'}
   - {seq: 5, role: markers, filename: assets/KR4d0575_005-SBCK.markers.yaml, hash: 'sha256:503abedf6712419bc647a166b446017aad2d3ce6eda6104eac554faa3276557f'}
-  - {seq: 6, role: markers, filename: assets/KR4d0575_006-SBCK.markers.yaml, hash: 'sha256:2bbb432dc13f98dfa6bc4b71f1d78cfcf820fc820ccc79ae6c3cb1e9041aad48'}
+  - {seq: 6, role: markers, filename: assets/KR4d0575_006-SBCK.markers.yaml, hash: 'sha256:3dc0d3d3623ac525b1e44fbab81e2d2adc7b77b37a5943361455e4afbb873b10'}
   - {seq: 7, role: markers, filename: assets/KR4d0575_007-SBCK.markers.yaml, hash: 'sha256:a9a87676ef9f6ce117d4763be5f73878d15e4e084d3e8e96a57ae842b69ed4ca'}
 table_of_contents:
 - ref:
@@ -115,4 +115,4 @@ table_of_contents:
   label: juan 007
   type: section
   level: 1
-hash: sha256:735e72ed3495816a3ca050807a0b4b8eda63c232be0c9a717eec0fd48d7de751
+hash: sha256:5417e2e942b89fc2f8e3a2635e79f23cf549a2076b9e00d5099a3e59b801c23e
