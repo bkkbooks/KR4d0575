@@ -20,7 +20,7 @@ editions:
   label: 【四部叢刊】
 assets:
   parts:
-  - {seq: 0, filename: KR4d0575_000.yaml, hash: 'sha256:71a3cba7a184655b57532dce8de9ca6f3c855977403d358ce1561078475a69e3'}
+  - {seq: 0, filename: KR4d0575_000.yaml, hash: 'sha256:93d7e365c715496adcb9d2f8fb1512cca2fe7af673e736b831198d240ad2e33f'}
   - {seq: 1, filename: KR4d0575_001.yaml, hash: 'sha256:76922888703e52fdea3d079bbe35d255320c6e96169aa5cb5babf718f175f412'}
   - {seq: 2, filename: KR4d0575_002.yaml, hash: 'sha256:ab720f4c8c4e39f95d9d4838d60999bdf8290ee8f03fc184b6109117b1aa3ddb'}
   - {seq: 3, filename: KR4d0575_003.yaml, hash: 'sha256:9794208fdcb31a33cad300f10fdddd2335a4bf12817124462c5f9da420dc1851'}
@@ -29,7 +29,7 @@ assets:
   - {seq: 6, filename: KR4d0575_006.yaml, hash: 'sha256:7b62c7e01f1b38b2246c0b94ecb7d5398f113f3ee110c576148efa4e3447e16c'}
   - {seq: 7, filename: KR4d0575_007.yaml, hash: 'sha256:d8f5ca6e9375dda85adf2484a513259924c206e5572325b14e395fc7aa59ecc6'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4d0575_000.markers.yaml, hash: 'sha256:c46093e1a464389def84ca5522a8c0e4f549ea035a16911f0f4448aecbfb8673'}
+  - {seq: 0, role: markers, filename: assets/KR4d0575_000.markers.yaml, hash: 'sha256:bbda41d450ce2542dd074423b242f3ebd6d088b29ce7821e94c990f28500c7cb'}
   - {seq: 1, role: markers, filename: assets/KR4d0575_001.markers.yaml, hash: 'sha256:5bd4ba14fd59add3b27eee086e3db1892af405994f1f25559a380ce7606fed82'}
   - {seq: 2, role: markers, filename: assets/KR4d0575_002.markers.yaml, hash: 'sha256:f822f6f0e03bac1e618dc4e2eeadc0414dd2ea9d40af488a82397eb33ee80055'}
   - {seq: 3, role: markers, filename: assets/KR4d0575_003.markers.yaml, hash: 'sha256:2d644bcefa81a987cfd8de949326ca0baf2adb6a1bed58f8ea7aecaf27109553'}
@@ -43,8 +43,8 @@ table_of_contents:
     marker_id: KR4d0575_SBCK_000-1a
     span:
     - body
-    - 0
-    - 414
+    - 468
+    - 882
   label: juan 000
   type: section
   level: 1
@@ -118,7 +118,7 @@ table_of_contents:
   label: juan 007
   type: section
   level: 1
-hash: sha256:6531a67f8af9638d70043b92532d9c32b37c693146467de12aa5649beb844119
+hash: sha256:438c6a4b565ec536383c767cab9aef87e5f9bd6a9ae5dccef84571663fdfa4b5
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
